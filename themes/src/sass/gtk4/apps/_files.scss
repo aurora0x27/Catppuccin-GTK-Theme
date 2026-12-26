@@ -199,14 +199,14 @@ box > button {
 
 #NautilusFileChooser,
 .nautilus-file-chooser gridview.view {
-	background-color: transparent;
+	background-color: #{$background};
 }
 
 #NautilusFileChooser,
 .nautilus-file-chooser,
 columnview.view,
 row.activatable > cell {
-	background-color: transparent;
+	background-color: #{$background};
 
 	listview.view {
 		> row.activatable {
